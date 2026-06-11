@@ -25,8 +25,8 @@ The script opens an interactive window AND saves `academic_dashboard.png`.
 ## Customization
 Edit the `data` dict at the top of the file:
 ```python
-"CGPA": [6.95, 7.1, 7.65, 7.93, 8.9, 9.2],   # ← your actual CGPAs
-"Marks": [88, 72, 92, 98, 90, 86],           # ← your latest sem marks
+"CGPA": [6.95, 7.1, 7.65, 7.93, 8.9, 9.2],   # ← actual CGPAs
+"Marks": [88, 72, 92, 98, 90, 86],           # ← latest sem marks
 ```
 
 ## Resume Line
